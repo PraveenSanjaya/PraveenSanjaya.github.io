@@ -137,8 +137,8 @@ export const PROJECTS: ProjectItem[] = [
       label: "CSP Repo Fork",
       url: "https://github.com/PraveenSanjaya/Smart-Restaurant-Management-System",
     },
-    image: "/images/projects/cinnamon-bistro.svg",
-    imageAlt: "Cinnamon Bistro 8-job GitHub Actions CI and microservice test architecture",
+    image: "/images/projects/cinnamon-bistro-hero.jpg",
+    imageAlt: "Cinnamon Bistro web application landing page screenshot",
   },
   {
     id: "distributed-file-storage",
