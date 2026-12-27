@@ -206,8 +206,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Full-Stack",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/self-study-delective-AI",
-    image: "/images/projects/study-detective.svg",
-    imageAlt: "AI Study Detective local MediaPipe verification and event-sourced timer state machine",
+    image: "/images/projects/study-detective-focus.jpg",
+    imageAlt: "AI Study Detective Focus Studio live timer and MediaPipe presence monitor screenshot",
   },
   {
     id: "ai-healthcare-platform",
