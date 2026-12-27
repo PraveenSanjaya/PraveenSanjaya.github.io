@@ -168,8 +168,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Distributed & Systems",
     featured: true,
     repoUrl: "https://github.com/WattBhanu/DistributedFileStorage_Group3",
-    image: "/images/projects/distributed-fs.svg",
-    imageAlt: "Distributed File Storage cluster topology with Raft leader and backup nodes",
+    image: "/images/projects/distributed-file-storage.jpg",
+    imageAlt: "Distributed File Storage cluster status and file management UI screenshot",
   },
   {
     id: "ai-study-detective",
