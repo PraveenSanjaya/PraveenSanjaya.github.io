@@ -34,19 +34,20 @@ function ProjectCard({ project }: { project: ProjectItem }) {
           className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]"
           loading="lazy"
         />
-        <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
-          <span className="rounded-full border border-slate-700/80 bg-slate-950/85 px-2.5 py-0.5 text-[11px] font-medium text-slate-200 backdrop-blur">
+      </div>
+
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
+        <div className="mb-2.5 flex flex-wrap gap-1.5">
+          <span className="rounded-full border border-slate-700/80 bg-slate-900 px-2.5 py-0.5 text-[11px] font-medium text-slate-200">
             {project.projectType}
           </span>
           <span
-            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold backdrop-blur ${statusStyle(project.status)}`}
+            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${statusStyle(project.status)}`}
           >
             {project.status} · {project.statusDetail}
           </span>
         </div>
-      </div>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="flex items-start justify-between gap-3">
           <h3 className="text-lg font-bold leading-snug text-white">{project.title}</h3>
         </div>
