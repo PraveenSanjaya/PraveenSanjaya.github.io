@@ -393,8 +393,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Full-Stack",
     featured: true,
     repoUrl: "https://github.com/WattBhanu/LumberyardManagement",
-    image: "/images/projects/lumberyard.svg",
-    imageAlt: "Lumberyard Management System 4-role RBAC and layered Spring Boot architecture",
+    image: "/images/projects/wood-moon-lumberyard.jpg",
+    imageAlt: "Wood Moon Enterprises Lumberyard Management Portal login screenshot",
   },
   {
     id: "facility-breach",
