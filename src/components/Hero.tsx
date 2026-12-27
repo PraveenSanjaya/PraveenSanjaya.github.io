@@ -121,18 +121,17 @@ export function Hero() {
         <div className="md:col-span-5 lg:col-span-4">
           <div className="glass-card relative mx-auto max-w-sm rounded-2xl p-6 shadow-2xl shadow-blue-950/30">
             <div className="flex flex-col items-center text-center">
-              <div
-                className="relative flex h-36 w-36 items-center justify-center rounded-2xl border border-cyan-400/35 bg-gradient-to-br from-blue-600/25 via-slate-900 to-purple-600/25 shadow-inner"
-                role="img"
-                aria-label="Profile initials placeholder for Praveen Sanjaya Perera"
-              >
-                <span className="bg-gradient-to-br from-blue-300 via-cyan-200 to-purple-300 bg-clip-text text-5xl font-extrabold tracking-tight text-transparent">
-                  {PROFILE.initials}
-                </span>
-                <span className="absolute -bottom-2.5 rounded-full border border-slate-700 bg-slate-950 px-3 py-0.5 font-mono text-[11px] font-medium text-cyan-300">
-                  SLIIT · CS
-                </span>
+              <div className="relative h-40 w-40 overflow-hidden rounded-2xl border-2 border-cyan-400/40 bg-slate-900 shadow-lg shadow-cyan-950/30">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/profile.jpg"
+                  alt="Praveen Sanjaya Perera"
+                  className="h-full w-full object-cover object-top"
+                />
               </div>
+              <span className="-mt-3 relative z-10 rounded-full border border-slate-700 bg-slate-950 px-3 py-0.5 font-mono text-[11px] font-medium text-cyan-300">
+                SLIIT · CS
+              </span>
 
               <div className="mt-6 w-full space-y-2.5 rounded-xl border border-slate-800/90 bg-slate-950/70 p-4 text-left font-mono text-xs">
                 <div className="flex items-center justify-between text-slate-400">
