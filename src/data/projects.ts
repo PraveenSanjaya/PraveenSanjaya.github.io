@@ -422,7 +422,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Distributed & Systems",
     featured: false,
     repoUrl: "https://github.com/Kunchana-Wijesinghe/Interactive-3D-Shooting-Game-GV-IS",
-    image: "/images/projects/facility-breach.svg",
-    imageAlt: "Facility Breach 3D tactical systems and AI agent architecture",
+    image: "/images/projects/facility-breach-gameplay.jpg",
+    imageAlt: "Facility Breach 3D tactical gameplay screenshot built with Unity 6 and C#",
   },
 ];
