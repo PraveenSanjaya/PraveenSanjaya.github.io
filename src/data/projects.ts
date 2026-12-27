@@ -357,8 +357,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Full-Stack",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/Thalahena-Public-Library-Management-System",
-    image: "/images/projects/thalahena-library-hero.png",
-    imageAlt: "Thalahena Public Library Management System interface preview",
+    image: "/images/projects/thalahena-library-login.jpg",
+    imageAlt: "Thalahena Public Library Management System login portal screenshot",
   },
   {
     id: "lumberyard-management",
