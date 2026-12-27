@@ -281,8 +281,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Full-Stack",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/ai-education-platform",
-    image: "/images/projects/ai-education-dashboard.png",
-    imageAlt: "AI Education Platform dark theme learner dashboard screenshot",
+    image: "/images/projects/ai-education-grammar.png",
+    imageAlt: "English for Sinhala AI Education Platform grammar path screenshot",
   },
   {
     id: "ai-powered-tech-pm",
