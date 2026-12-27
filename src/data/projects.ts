@@ -318,8 +318,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Backend & AI",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/AI-Powered-Tech-PM",
-    image: "/images/projects/tech-pm.svg",
-    imageAlt: "AI-Powered Tech PM sprint risk analysis and approval state machine",
+    image: "/images/projects/ai-tech-pm.png",
+    imageAlt: "AI-Powered Tech PM sprint dashboard screenshot",
   },
   {
     id: "thalahena-library",
