@@ -243,8 +243,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Full-Stack",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/AI-Healthcare-Platform",
-    image: "/images/projects/healthcare-platform.svg",
-    imageAlt: "ClinicAssist PHI safeguard pipeline and RBAC template workflow",
+    image: "/images/projects/clinicassist-dashboard.png",
+    imageAlt: "ClinicAssist AI Healthcare Platform dashboard screenshot",
   },
   {
     id: "ai-education-platform",
