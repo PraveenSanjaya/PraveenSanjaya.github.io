@@ -59,8 +59,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Backend & AI",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/AI_Job_Interview_Simulator",
-    image: "/images/projects/interview-sim.svg",
-    imageAlt: "AI Job Interview Simulator architecture and interview matching overview",
+    image: "/images/projects/interview-simulator.png",
+    imageAlt: "AI Job Interview Simulator dashboard screenshot",
   },
   {
     id: "ai-srs-generator-memory",
