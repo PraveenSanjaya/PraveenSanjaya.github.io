@@ -96,8 +96,8 @@ export const PROJECTS: ProjectItem[] = [
     category: "Backend & AI",
     featured: true,
     repoUrl: "https://github.com/PraveenSanjaya/AI_SRS_Generator_with_Memory",
-    image: "/images/projects/srs-memory.svg",
-    imageAlt: "AI SRS Generator with Memory conflict detection and retrieval workflow diagram",
+    image: "/images/projects/srs-generator.jpg",
+    imageAlt: "AI SRS Generator with Memory workspace screenshot",
   },
   {
     id: "cinnamon-bistro",
